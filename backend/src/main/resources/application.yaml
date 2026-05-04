@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/btl_pttkhttt?currentSchema=public
+    username: postgres
+    password: 123456
+server:
+  port: 8081
